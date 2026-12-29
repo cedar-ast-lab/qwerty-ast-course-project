@@ -1,0 +1,30 @@
+{
+  "files": [
+    {
+      "path": "after.py",
+      "lines": 13,
+      "functions": [
+        {
+          "name": "collect",
+          "line": 2,
+          "lines": 8,
+          "complexity": 3
+        },
+        {
+          "name": "classify",
+          "line": 12,
+          "lines": 2,
+          "complexity": 3
+        }
+      ]
+    }
+  ],
+  "findings": [],
+  "errors": [],
+  "summary": {
+    "files": 1,
+    "functions": 2,
+    "findings": 0,
+    "errors": 0
+  }
+}

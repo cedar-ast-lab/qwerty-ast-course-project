@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+qa/
+build_pdf.py
+build_report.py
+docs/*.docx

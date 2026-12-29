@@ -1,0 +1,22 @@
+test_async (test_qwerty.AnalyzerTests.test_async) ... ok
+test_bare_except (test_qwerty.AnalyzerTests.test_bare_except) ... ok
+test_boolean_complexity (test_qwerty.AnalyzerTests.test_boolean_complexity) ... ok
+test_cli_exit_codes (test_qwerty.AnalyzerTests.test_cli_exit_codes) ... ok
+test_comments_strings (test_qwerty.AnalyzerTests.test_comments_strings) ... ok
+test_complexity_boundary (test_qwerty.AnalyzerTests.test_complexity_boundary) ... ok
+test_comprehension (test_qwerty.AnalyzerTests.test_comprehension) ... ok
+test_defaults (test_qwerty.AnalyzerTests.test_defaults) ... ok
+test_encoding (test_qwerty.AnalyzerTests.test_encoding) ... ok
+test_errors_and_exclusions (test_qwerty.AnalyzerTests.test_errors_and_exclusions) ... ok
+test_immutable (test_qwerty.AnalyzerTests.test_immutable) ... ok
+test_match (test_qwerty.AnalyzerTests.test_match) ... ok
+test_missing_input (test_qwerty.AnalyzerTests.test_missing_input) ... ok
+test_nested_scope (test_qwerty.AnalyzerTests.test_nested_scope) ... ok
+test_never_executes (test_qwerty.AnalyzerTests.test_never_executes) ... ok
+test_specific_except (test_qwerty.AnalyzerTests.test_specific_except) ... ok
+test_threshold_boundary (test_qwerty.AnalyzerTests.test_threshold_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.209s
+
+OK

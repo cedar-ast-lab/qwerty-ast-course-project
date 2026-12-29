@@ -1,0 +1,79 @@
+{
+  "files": [
+    {
+      "path": "qwerty.py",
+      "lines": 136,
+      "functions": [
+        {
+          "name": "__init__",
+          "line": 20,
+          "lines": 6,
+          "complexity": 1
+        },
+        {
+          "name": "emit",
+          "line": 27,
+          "lines": 2,
+          "complexity": 1
+        },
+        {
+          "name": "visit_ExceptHandler",
+          "line": 30,
+          "lines": 4,
+          "complexity": 2
+        },
+        {
+          "name": "visit_FunctionDef",
+          "line": 35,
+          "lines": 14,
+          "complexity": 7
+        },
+        {
+          "name": "function_complexity",
+          "line": 53,
+          "lines": 22,
+          "complexity": 2
+        },
+        {
+          "name": "walk",
+          "line": 56,
+          "lines": 16,
+          "complexity": 10
+        },
+        {
+          "name": "analyze_text",
+          "line": 77,
+          "lines": 5,
+          "complexity": 1
+        },
+        {
+          "name": "scan",
+          "line": 84,
+          "lines": 26,
+          "complexity": 12
+        },
+        {
+          "name": "main",
+          "line": 112,
+          "lines": 21,
+          "complexity": 6
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "path": "qwerty.py",
+      "line": 84,
+      "rule": "Q004",
+      "message": "structural complexity 12; limit 10"
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "files": 1,
+    "functions": 9,
+    "findings": 1,
+    "errors": 0
+  }
+}

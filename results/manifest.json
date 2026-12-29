@@ -1,0 +1,25 @@
+{
+  "python": "3.12.14",
+  "modules": {
+    "ast": {
+      "sha256": "b515c23dbbc459329d3b802a3aac742cc456d7472e66f7ed6e9dc97e40596d7d",
+      "source": "CPython Lib/ast.py"
+    },
+    "tokenize": {
+      "sha256": "026f566ac63e60d69c8185a3880831b657accc5eac984fadf271fc99a5e5825d",
+      "source": "CPython Lib/tokenize.py"
+    },
+    "pathlib": {
+      "sha256": "10ba48ae8063cfe7589436041d0d4628c05f427c7709cf8e75e486f8930cc32c",
+      "source": "CPython Lib/pathlib.py"
+    },
+    "argparse": {
+      "sha256": "7cc582dcb3b76e2c957f78a3f74e9809d6c311d6aab7bcaa2c9954d0cbff5f30",
+      "source": "CPython Lib/argparse.py"
+    },
+    "textwrap": {
+      "sha256": "62867e40cdea6669b361f72af4d7daf0359f207c92cbeddfc7c7506397c1f31c",
+      "source": "CPython Lib/textwrap.py"
+    }
+  }
+}

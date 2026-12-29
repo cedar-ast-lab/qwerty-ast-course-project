@@ -1,0 +1,2971 @@
+{
+  "ast": {
+    "files": [
+      {
+        "path": "ast.py",
+        "lines": 1840,
+        "functions": [
+          {
+            "name": "parse",
+            "line": 34,
+            "lines": 20,
+            "complexity": 5
+          },
+          {
+            "name": "literal_eval",
+            "line": 56,
+            "lines": 57,
+            "complexity": 3
+          },
+          {
+            "name": "_raise_malformed_node",
+            "line": 69,
+            "lines": 5,
+            "complexity": 2
+          },
+          {
+            "name": "_convert_num",
+            "line": 74,
+            "lines": 4,
+            "complexity": 3
+          },
+          {
+            "name": "_convert_signed_num",
+            "line": 78,
+            "lines": 8,
+            "complexity": 4
+          },
+          {
+            "name": "_convert",
+            "line": 86,
+            "lines": 26,
+            "complexity": 16
+          },
+          {
+            "name": "dump",
+            "line": 115,
+            "lines": 65,
+            "complexity": 4
+          },
+          {
+            "name": "_format",
+            "line": 127,
+            "lines": 47,
+            "complexity": 21
+          },
+          {
+            "name": "copy_location",
+            "line": 182,
+            "lines": 15,
+            "complexity": 7
+          },
+          {
+            "name": "fix_missing_locations",
+            "line": 199,
+            "lines": 33,
+            "complexity": 1
+          },
+          {
+            "name": "_fix",
+            "line": 207,
+            "lines": 23,
+            "complexity": 10
+          },
+          {
+            "name": "increment_lineno",
+            "line": 234,
+            "lines": 21,
+            "complexity": 6
+          },
+          {
+            "name": "iter_fields",
+            "line": 257,
+            "lines": 10,
+            "complexity": 3
+          },
+          {
+            "name": "iter_child_nodes",
+            "line": 269,
+            "lines": 12,
+            "complexity": 6
+          },
+          {
+            "name": "get_docstring",
+            "line": 283,
+            "lines": 22,
+            "complexity": 7
+          },
+          {
+            "name": "_splitlines_no_ff",
+            "line": 308,
+            "lines": 11,
+            "complexity": 4
+          },
+          {
+            "name": "_pad_whitespace",
+            "line": 321,
+            "lines": 9,
+            "complexity": 3
+          },
+          {
+            "name": "get_source_segment",
+            "line": 332,
+            "lines": 35,
+            "complexity": 6
+          },
+          {
+            "name": "walk",
+            "line": 369,
+            "lines": 12,
+            "complexity": 2
+          },
+          {
+            "name": "visit",
+            "line": 403,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "generic_visit",
+            "line": 409,
+            "lines": 9,
+            "complexity": 6
+          },
+          {
+            "name": "visit_Constant",
+            "line": 419,
+            "lines": 20,
+            "complexity": 6
+          },
+          {
+            "name": "generic_visit",
+            "line": 477,
+            "lines": 21,
+            "complexity": 9
+          },
+          {
+            "name": "_n_getter",
+            "line": 514,
+            "lines": 7,
+            "complexity": 1
+          },
+          {
+            "name": "_n_setter",
+            "line": 522,
+            "lines": 6,
+            "complexity": 1
+          },
+          {
+            "name": "_s_getter",
+            "line": 529,
+            "lines": 7,
+            "complexity": 1
+          },
+          {
+            "name": "_s_setter",
+            "line": 537,
+            "lines": 6,
+            "complexity": 1
+          },
+          {
+            "name": "__init__",
+            "line": 549,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "__instancecheck__",
+            "line": 552,
+            "lines": 21,
+            "complexity": 6
+          },
+          {
+            "name": "_new",
+            "line": 574,
+            "lines": 15,
+            "complexity": 5
+          },
+          {
+            "name": "__new__",
+            "line": 608,
+            "lines": 8,
+            "complexity": 2
+          },
+          {
+            "name": "__new__",
+            "line": 649,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "__new__",
+            "line": 654,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "_dims_getter",
+            "line": 662,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "_dims_setter",
+            "line": 666,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "next",
+            "line": 713,
+            "lines": 5,
+            "complexity": 2
+          },
+          {
+            "name": "__init__",
+            "line": 729,
+            "lines": 7,
+            "complexity": 1
+          },
+          {
+            "name": "interleave",
+            "line": 737,
+            "lines": 11,
+            "complexity": 3
+          },
+          {
+            "name": "items_view",
+            "line": 749,
+            "lines": 9,
+            "complexity": 2
+          },
+          {
+            "name": "maybe_newline",
+            "line": 759,
+            "lines": 4,
+            "complexity": 2
+          },
+          {
+            "name": "fill",
+            "line": 764,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "write",
+            "line": 770,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "buffered",
+            "line": 775,
+            "lines": 8,
+            "complexity": 2
+          },
+          {
+            "name": "block",
+            "line": 785,
+            "lines": 12,
+            "complexity": 2
+          },
+          {
+            "name": "delimit",
+            "line": 799,
+            "lines": 7,
+            "complexity": 1
+          },
+          {
+            "name": "delimit_if",
+            "line": 807,
+            "lines": 5,
+            "complexity": 2
+          },
+          {
+            "name": "require_parens",
+            "line": 813,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "get_precedence",
+            "line": 817,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "set_precedence",
+            "line": 820,
+            "lines": 3,
+            "complexity": 2
+          },
+          {
+            "name": "get_raw_docstring",
+            "line": 824,
+            "lines": 15,
+            "complexity": 6
+          },
+          {
+            "name": "get_type_comment",
+            "line": 840,
+            "lines": 4,
+            "complexity": 3
+          },
+          {
+            "name": "traverse",
+            "line": 845,
+            "lines": 6,
+            "complexity": 3
+          },
+          {
+            "name": "visit",
+            "line": 855,
+            "lines": 6,
+            "complexity": 1
+          },
+          {
+            "name": "_write_docstring_and_traverse_body",
+            "line": 862,
+            "lines": 6,
+            "complexity": 2
+          },
+          {
+            "name": "visit_Module",
+            "line": 869,
+            "lines": 7,
+            "complexity": 2
+          },
+          {
+            "name": "visit_FunctionType",
+            "line": 877,
+            "lines": 8,
+            "complexity": 1
+          },
+          {
+            "name": "visit_Expr",
+            "line": 886,
+            "lines": 4,
+            "complexity": 1
+          },
+          {
+            "name": "visit_NamedExpr",
+            "line": 891,
+            "lines": 6,
+            "complexity": 1
+          },
+          {
+            "name": "visit_Import",
+            "line": 898,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "visit_ImportFrom",
+            "line": 902,
+            "lines": 7,
+            "complexity": 3
+          },
+          {
+            "name": "visit_Assign",
+            "line": 910,
+            "lines": 9,
+            "complexity": 3
+          },
+          {
+            "name": "visit_AugAssign",
+            "line": 920,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "visit_AnnAssign",
+            "line": 926,
+            "lines": 9,
+            "complexity": 3
+          },
+          {
+            "name": "visit_Return",
+            "line": 936,
+            "lines": 5,
+            "complexity": 2
+          },
+          {
+            "name": "visit_Pass",
+            "line": 942,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "visit_Break",
+            "line": 945,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "visit_Continue",
+            "line": 948,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "visit_Delete",
+            "line": 951,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "visit_Assert",
+            "line": 955,
+            "lines": 6,
+            "complexity": 2
+          },
+          {
+            "name": "visit_Global",
+            "line": 962,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "visit_Nonlocal",
+            "line": 966,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "visit_Await",
+            "line": 970,
+            "lines": 7,
+            "complexity": 2
+          },
+          {
+            "name": "visit_Yield",
+            "line": 978,
+            "lines": 7,
+            "complexity": 2
+          },
+          {
+            "name": "visit_YieldFrom",
+            "line": 986,
+            "lines": 7,
+            "complexity": 2
+          },
+          {
+            "name": "visit_Raise",
+            "line": 994,
+            "lines": 11,
+            "complexity": 4
+          },
+          {
+            "name": "do_visit_try",
+            "line": 1006,
+            "lines": 14,
+            "complexity": 4
+          },
+          {
+            "name": "visit_Try",
+            "line": 1021,
+            "lines": 7,
+            "complexity": 1
+          },
+          {
+            "name": "visit_TryStar",
+            "line": 1029,
+            "lines": 7,
+            "complexity": 1
+          },
+          {
+            "name": "visit_ExceptHandler",
+            "line": 1037,
+            "lines": 10,
+            "complexity": 4
+          },
+          {
+            "name": "visit_ClassDef",
+            "line": 1048,
+            "lines": 25,
+            "complexity": 8
+          },
+          {
+            "name": "visit_FunctionDef",
+            "line": 1074,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "visit_AsyncFunctionDef",
+            "line": 1077,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "_function_helper",
+            "line": 1080,
+            "lines": 16,
+            "complexity": 4
+          },
+          {
+            "name": "_type_params_helper",
+            "line": 1097,
+            "lines": 4,
+            "complexity": 3
+          },
+          {
+            "name": "visit_TypeVar",
+            "line": 1102,
+            "lines": 5,
+            "complexity": 2
+          },
+          {
+            "name": "visit_TypeVarTuple",
+            "line": 1108,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "visit_ParamSpec",
+            "line": 1111,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "visit_TypeAlias",
+            "line": 1114,
+            "lines": 6,
+            "complexity": 1
+          },
+          {
+            "name": "visit_For",
+            "line": 1121,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "visit_AsyncFor",
+            "line": 1124,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "_for_helper",
+            "line": 1127,
+            "lines": 12,
+            "complexity": 2
+          },
+          {
+            "name": "visit_If",
+            "line": 1140,
+            "lines": 17,
+            "complexity": 5
+          },
+          {
+            "name": "visit_While",
+            "line": 1158,
+            "lines": 9,
+            "complexity": 2
+          },
+          {
+            "name": "visit_With",
+            "line": 1168,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "visit_AsyncWith",
+            "line": 1174,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "_str_literal_helper",
+            "line": 1180,
+            "lines": 37,
+            "complexity": 11
+          },
+          {
+            "name": "escape_char",
+            "line": 1186,
+            "lines": 9,
+            "complexity": 5
+          },
+          {
+            "name": "_write_str_avoiding_backslashes",
+            "line": 1218,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "visit_JoinedStr",
+            "line": 1224,
+            "lines": 51,
+            "complexity": 14
+          },
+          {
+            "name": "_write_fstring_inner",
+            "line": 1276,
+            "lines": 18,
+            "complexity": 7
+          },
+          {
+            "name": "visit_FormattedValue",
+            "line": 1295,
+            "lines": 17,
+            "complexity": 4
+          },
+          {
+            "name": "unparse_inner",
+            "line": 1296,
+            "lines": 4,
+            "complexity": 1
+          },
+          {
+            "name": "visit_Name",
+            "line": 1313,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "_write_docstring",
+            "line": 1316,
+            "lines": 5,
+            "complexity": 2
+          },
+          {
+            "name": "_write_constant",
+            "line": 1322,
+            "lines": 13,
+            "complexity": 4
+          },
+          {
+            "name": "visit_Constant",
+            "line": 1336,
+            "lines": 11,
+            "complexity": 4
+          },
+          {
+            "name": "visit_List",
+            "line": 1348,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "visit_ListComp",
+            "line": 1352,
+            "lines": 5,
+            "complexity": 2
+          },
+          {
+            "name": "visit_GeneratorExp",
+            "line": 1358,
+            "lines": 5,
+            "complexity": 2
+          },
+          {
+            "name": "visit_SetComp",
+            "line": 1364,
+            "lines": 5,
+            "complexity": 2
+          },
+          {
+            "name": "visit_DictComp",
+            "line": 1370,
+            "lines": 7,
+            "complexity": 2
+          },
+          {
+            "name": "visit_comprehension",
+            "line": 1378,
+            "lines": 13,
+            "complexity": 3
+          },
+          {
+            "name": "visit_IfExp",
+            "line": 1392,
+            "lines": 9,
+            "complexity": 1
+          },
+          {
+            "name": "visit_Set",
+            "line": 1402,
+            "lines": 8,
+            "complexity": 2
+          },
+          {
+            "name": "visit_Dict",
+            "line": 1411,
+            "lines": 21,
+            "complexity": 1
+          },
+          {
+            "name": "write_key_value_pair",
+            "line": 1412,
+            "lines": 4,
+            "complexity": 1
+          },
+          {
+            "name": "write_item",
+            "line": 1417,
+            "lines": 10,
+            "complexity": 2
+          },
+          {
+            "name": "visit_Tuple",
+            "line": 1433,
+            "lines": 7,
+            "complexity": 2
+          },
+          {
+            "name": "visit_UnaryOp",
+            "line": 1449,
+            "lines": 11,
+            "complexity": 2
+          },
+          {
+            "name": "visit_BinOp",
+            "line": 1494,
+            "lines": 16,
+            "complexity": 2
+          },
+          {
+            "name": "visit_Compare",
+            "line": 1524,
+            "lines": 7,
+            "complexity": 2
+          },
+          {
+            "name": "visit_BoolOp",
+            "line": 1535,
+            "lines": 13,
+            "complexity": 1
+          },
+          {
+            "name": "increasing_level_traverse",
+            "line": 1539,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "visit_Attribute",
+            "line": 1549,
+            "lines": 10,
+            "complexity": 3
+          },
+          {
+            "name": "visit_Call",
+            "line": 1560,
+            "lines": 17,
+            "complexity": 5
+          },
+          {
+            "name": "visit_Subscript",
+            "line": 1578,
+            "lines": 15,
+            "complexity": 2
+          },
+          {
+            "name": "is_non_empty_tuple",
+            "line": 1579,
+            "lines": 5,
+            "complexity": 2
+          },
+          {
+            "name": "visit_Starred",
+            "line": 1594,
+            "lines": 4,
+            "complexity": 1
+          },
+          {
+            "name": "visit_Ellipsis",
+            "line": 1599,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "visit_Slice",
+            "line": 1602,
+            "lines": 9,
+            "complexity": 4
+          },
+          {
+            "name": "visit_Match",
+            "line": 1612,
+            "lines": 6,
+            "complexity": 2
+          },
+          {
+            "name": "visit_arg",
+            "line": 1619,
+            "lines": 5,
+            "complexity": 2
+          },
+          {
+            "name": "visit_arguments",
+            "line": 1625,
+            "lines": 50,
+            "complexity": 16
+          },
+          {
+            "name": "visit_keyword",
+            "line": 1676,
+            "lines": 7,
+            "complexity": 2
+          },
+          {
+            "name": "visit_Lambda",
+            "line": 1684,
+            "lines": 10,
+            "complexity": 2
+          },
+          {
+            "name": "visit_alias",
+            "line": 1695,
+            "lines": 4,
+            "complexity": 2
+          },
+          {
+            "name": "visit_withitem",
+            "line": 1700,
+            "lines": 5,
+            "complexity": 2
+          },
+          {
+            "name": "visit_match_case",
+            "line": 1706,
+            "lines": 8,
+            "complexity": 2
+          },
+          {
+            "name": "visit_MatchValue",
+            "line": 1715,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "visit_MatchSingleton",
+            "line": 1718,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "visit_MatchSequence",
+            "line": 1721,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "visit_MatchStar",
+            "line": 1727,
+            "lines": 5,
+            "complexity": 2
+          },
+          {
+            "name": "visit_MatchMapping",
+            "line": 1733,
+            "lines": 19,
+            "complexity": 3
+          },
+          {
+            "name": "write_key_pattern_pair",
+            "line": 1734,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "visit_MatchClass",
+            "line": 1753,
+            "lines": 22,
+            "complexity": 3
+          },
+          {
+            "name": "write_attr_pattern",
+            "line": 1763,
+            "lines": 4,
+            "complexity": 1
+          },
+          {
+            "name": "visit_MatchAs",
+            "line": 1776,
+            "lines": 12,
+            "complexity": 3
+          },
+          {
+            "name": "visit_MatchOr",
+            "line": 1789,
+            "lines": 4,
+            "complexity": 1
+          },
+          {
+            "name": "unparse",
+            "line": 1794,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "__getattr__",
+            "line": 1804,
+            "lines": 9,
+            "complexity": 2
+          },
+          {
+            "name": "main",
+            "line": 1815,
+            "lines": 23,
+            "complexity": 1
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "path": "ast.py",
+        "line": 56,
+        "rule": "Q003",
+        "message": "function spans 57 lines; limit 50"
+      },
+      {
+        "path": "ast.py",
+        "line": 86,
+        "rule": "Q004",
+        "message": "structural complexity 16; limit 10"
+      },
+      {
+        "path": "ast.py",
+        "line": 115,
+        "rule": "Q003",
+        "message": "function spans 65 lines; limit 50"
+      },
+      {
+        "path": "ast.py",
+        "line": 127,
+        "rule": "Q004",
+        "message": "structural complexity 21; limit 10"
+      },
+      {
+        "path": "ast.py",
+        "line": 1180,
+        "rule": "Q004",
+        "message": "structural complexity 11; limit 10"
+      },
+      {
+        "path": "ast.py",
+        "line": 1224,
+        "rule": "Q003",
+        "message": "function spans 51 lines; limit 50"
+      },
+      {
+        "path": "ast.py",
+        "line": 1224,
+        "rule": "Q004",
+        "message": "structural complexity 14; limit 10"
+      },
+      {
+        "path": "ast.py",
+        "line": 1625,
+        "rule": "Q004",
+        "message": "structural complexity 16; limit 10"
+      }
+    ],
+    "errors": [],
+    "summary": {
+      "files": 1,
+      "functions": 151,
+      "findings": 8,
+      "errors": 0
+    }
+  },
+  "tokenize": {
+    "files": [
+      {
+        "path": "tokenize.py",
+        "lines": 594,
+        "functions": [
+          {
+            "name": "__repr__",
+            "line": 48,
+            "lines": 4,
+            "complexity": 1
+          },
+          {
+            "name": "exact_type",
+            "line": 54,
+            "lines": 5,
+            "complexity": 3
+          },
+          {
+            "name": "group",
+            "line": 60,
+            "lines": 1,
+            "complexity": 1
+          },
+          {
+            "name": "any",
+            "line": 61,
+            "lines": 1,
+            "complexity": 1
+          },
+          {
+            "name": "maybe",
+            "line": 62,
+            "lines": 1,
+            "complexity": 1
+          },
+          {
+            "name": "_all_string_prefixes",
+            "line": 85,
+            "lines": 14,
+            "complexity": 5
+          },
+          {
+            "name": "_compile",
+            "line": 101,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "__init__",
+            "line": 169,
+            "lines": 7,
+            "complexity": 1
+          },
+          {
+            "name": "add_whitespace",
+            "line": 177,
+            "lines": 9,
+            "complexity": 5
+          },
+          {
+            "name": "add_backslash_continuation",
+            "line": 187,
+            "lines": 16,
+            "complexity": 3
+          },
+          {
+            "name": "escape_brackets",
+            "line": 204,
+            "lines": 22,
+            "complexity": 8
+          },
+          {
+            "name": "untokenize",
+            "line": 227,
+            "lines": 46,
+            "complexity": 15
+          },
+          {
+            "name": "compat",
+            "line": 274,
+            "lines": 52,
+            "complexity": 20
+          },
+          {
+            "name": "untokenize",
+            "line": 328,
+            "lines": 19,
+            "complexity": 2
+          },
+          {
+            "name": "_get_normal_name",
+            "line": 349,
+            "lines": 10,
+            "complexity": 5
+          },
+          {
+            "name": "detect_encoding",
+            "line": 360,
+            "lines": 91,
+            "complexity": 8
+          },
+          {
+            "name": "read_or_stop",
+            "line": 384,
+            "lines": 5,
+            "complexity": 2
+          },
+          {
+            "name": "find_cookie",
+            "line": 390,
+            "lines": 37,
+            "complexity": 9
+          },
+          {
+            "name": "open",
+            "line": 453,
+            "lines": 14,
+            "complexity": 2
+          },
+          {
+            "name": "tokenize",
+            "line": 468,
+            "lines": 27,
+            "complexity": 3
+          },
+          {
+            "name": "generate_tokens",
+            "line": 496,
+            "lines": 7,
+            "complexity": 1
+          },
+          {
+            "name": "main",
+            "line": 504,
+            "lines": 62,
+            "complexity": 10
+          },
+          {
+            "name": "perror",
+            "line": 508,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "error",
+            "line": 512,
+            "lines": 9,
+            "complexity": 3
+          },
+          {
+            "name": "_transform_msg",
+            "line": 567,
+            "lines": 9,
+            "complexity": 2
+          },
+          {
+            "name": "_generate_tokens_from_c_tokenizer",
+            "line": 577,
+            "lines": 14,
+            "complexity": 5
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "path": "tokenize.py",
+        "line": 227,
+        "rule": "Q004",
+        "message": "structural complexity 15; limit 10"
+      },
+      {
+        "path": "tokenize.py",
+        "line": 274,
+        "rule": "Q003",
+        "message": "function spans 52 lines; limit 50"
+      },
+      {
+        "path": "tokenize.py",
+        "line": 274,
+        "rule": "Q004",
+        "message": "structural complexity 20; limit 10"
+      },
+      {
+        "path": "tokenize.py",
+        "line": 360,
+        "rule": "Q003",
+        "message": "function spans 91 lines; limit 50"
+      },
+      {
+        "path": "tokenize.py",
+        "line": 464,
+        "rule": "Q001",
+        "message": "bare except catches BaseException"
+      },
+      {
+        "path": "tokenize.py",
+        "line": 504,
+        "rule": "Q003",
+        "message": "function spans 62 lines; limit 50"
+      }
+    ],
+    "errors": [],
+    "summary": {
+      "files": 1,
+      "functions": 26,
+      "findings": 6,
+      "errors": 0
+    }
+  },
+  "pathlib": {
+    "files": [
+      {
+        "path": "pathlib.py",
+        "lines": 1435,
+        "functions": [
+          {
+            "name": "_ignore_error",
+            "line": 52,
+            "lines": 3,
+            "complexity": 2
+          },
+          {
+            "name": "_is_case_sensitive",
+            "line": 58,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "_make_selector",
+            "line": 82,
+            "lines": 22,
+            "complexity": 8
+          },
+          {
+            "name": "_compile_pattern",
+            "line": 107,
+            "lines": 3,
+            "complexity": 2
+          },
+          {
+            "name": "_compile_pattern_lines",
+            "line": 113,
+            "lines": 36,
+            "complexity": 5
+          },
+          {
+            "name": "__init__",
+            "line": 155,
+            "lines": 8,
+            "complexity": 2
+          },
+          {
+            "name": "select_from",
+            "line": 164,
+            "lines": 8,
+            "complexity": 2
+          },
+          {
+            "name": "_select_from",
+            "line": 176,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "__init__",
+            "line": 182,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "_select_from",
+            "line": 185,
+            "lines": 4,
+            "complexity": 2
+          },
+          {
+            "name": "__init__",
+            "line": 193,
+            "lines": 6,
+            "complexity": 2
+          },
+          {
+            "name": "_select_from",
+            "line": 200,
+            "lines": 21,
+            "complexity": 8
+          },
+          {
+            "name": "__init__",
+            "line": 225,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "_iterate_directories",
+            "line": 228,
+            "lines": 5,
+            "complexity": 3
+          },
+          {
+            "name": "_select_from",
+            "line": 234,
+            "lines": 5,
+            "complexity": 3
+          },
+          {
+            "name": "_select_from",
+            "line": 248,
+            "lines": 9,
+            "complexity": 3
+          },
+          {
+            "name": "__init__",
+            "line": 268,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "__len__",
+            "line": 274,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "__getitem__",
+            "line": 277,
+            "lines": 10,
+            "complexity": 6
+          },
+          {
+            "name": "__repr__",
+            "line": 288,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "__new__",
+            "line": 343,
+            "lines": 9,
+            "complexity": 3
+          },
+          {
+            "name": "__reduce__",
+            "line": 353,
+            "lines": 4,
+            "complexity": 1
+          },
+          {
+            "name": "__init__",
+            "line": 358,
+            "lines": 21,
+            "complexity": 6
+          },
+          {
+            "name": "with_segments",
+            "line": 380,
+            "lines": 6,
+            "complexity": 1
+          },
+          {
+            "name": "_parse_path",
+            "line": 388,
+            "lines": 18,
+            "complexity": 12
+          },
+          {
+            "name": "_load_parts",
+            "line": 407,
+            "lines": 12,
+            "complexity": 3
+          },
+          {
+            "name": "_from_parsed_parts",
+            "line": 420,
+            "lines": 8,
+            "complexity": 2
+          },
+          {
+            "name": "_format_parsed_parts",
+            "line": 430,
+            "lines": 6,
+            "complexity": 5
+          },
+          {
+            "name": "__str__",
+            "line": 437,
+            "lines": 9,
+            "complexity": 3
+          },
+          {
+            "name": "__fspath__",
+            "line": 447,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "as_posix",
+            "line": 450,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "__bytes__",
+            "line": 456,
+            "lines": 4,
+            "complexity": 1
+          },
+          {
+            "name": "__repr__",
+            "line": 461,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "as_uri",
+            "line": 464,
+            "lines": 19,
+            "complexity": 5
+          },
+          {
+            "name": "_str_normcase",
+            "line": 485,
+            "lines": 10,
+            "complexity": 3
+          },
+          {
+            "name": "_parts_normcase",
+            "line": 497,
+            "lines": 7,
+            "complexity": 2
+          },
+          {
+            "name": "_lines",
+            "line": 506,
+            "lines": 12,
+            "complexity": 3
+          },
+          {
+            "name": "__eq__",
+            "line": 519,
+            "lines": 4,
+            "complexity": 3
+          },
+          {
+            "name": "__hash__",
+            "line": 524,
+            "lines": 6,
+            "complexity": 2
+          },
+          {
+            "name": "__lt__",
+            "line": 531,
+            "lines": 4,
+            "complexity": 3
+          },
+          {
+            "name": "__le__",
+            "line": 536,
+            "lines": 4,
+            "complexity": 3
+          },
+          {
+            "name": "__gt__",
+            "line": 541,
+            "lines": 4,
+            "complexity": 3
+          },
+          {
+            "name": "__ge__",
+            "line": 546,
+            "lines": 4,
+            "complexity": 3
+          },
+          {
+            "name": "drive",
+            "line": 552,
+            "lines": 7,
+            "complexity": 2
+          },
+          {
+            "name": "root",
+            "line": 561,
+            "lines": 7,
+            "complexity": 2
+          },
+          {
+            "name": "_tail",
+            "line": 570,
+            "lines": 6,
+            "complexity": 2
+          },
+          {
+            "name": "anchor",
+            "line": 578,
+            "lines": 4,
+            "complexity": 1
+          },
+          {
+            "name": "name",
+            "line": 584,
+            "lines": 6,
+            "complexity": 2
+          },
+          {
+            "name": "suffix",
+            "line": 592,
+            "lines": 12,
+            "complexity": 2
+          },
+          {
+            "name": "suffixes",
+            "line": 606,
+            "lines": 11,
+            "complexity": 3
+          },
+          {
+            "name": "stem",
+            "line": 619,
+            "lines": 8,
+            "complexity": 2
+          },
+          {
+            "name": "with_name",
+            "line": 628,
+            "lines": 9,
+            "complexity": 7
+          },
+          {
+            "name": "with_stem",
+            "line": 638,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "with_suffix",
+            "line": 642,
+            "lines": 20,
+            "complexity": 9
+          },
+          {
+            "name": "relative_to",
+            "line": 663,
+            "lines": 26,
+            "complexity": 6
+          },
+          {
+            "name": "is_relative_to",
+            "line": 690,
+            "lines": 11,
+            "complexity": 3
+          },
+          {
+            "name": "parts",
+            "line": 703,
+            "lines": 7,
+            "complexity": 3
+          },
+          {
+            "name": "joinpath",
+            "line": 711,
+            "lines": 7,
+            "complexity": 1
+          },
+          {
+            "name": "__truediv__",
+            "line": 719,
+            "lines": 5,
+            "complexity": 2
+          },
+          {
+            "name": "__rtruediv__",
+            "line": 725,
+            "lines": 5,
+            "complexity": 2
+          },
+          {
+            "name": "parent",
+            "line": 732,
+            "lines": 8,
+            "complexity": 2
+          },
+          {
+            "name": "parents",
+            "line": 742,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "is_absolute",
+            "line": 748,
+            "lines": 14,
+            "complexity": 6
+          },
+          {
+            "name": "is_reserved",
+            "line": 763,
+            "lines": 15,
+            "complexity": 4
+          },
+          {
+            "name": "match",
+            "line": 779,
+            "lines": 15,
+            "complexity": 6
+          },
+          {
+            "name": "stat",
+            "line": 835,
+            "lines": 6,
+            "complexity": 1
+          },
+          {
+            "name": "lstat",
+            "line": 842,
+            "lines": 6,
+            "complexity": 1
+          },
+          {
+            "name": "exists",
+            "line": 852,
+            "lines": 17,
+            "complexity": 4
+          },
+          {
+            "name": "is_dir",
+            "line": 870,
+            "lines": 15,
+            "complexity": 4
+          },
+          {
+            "name": "is_file",
+            "line": 886,
+            "lines": 16,
+            "complexity": 4
+          },
+          {
+            "name": "is_mount",
+            "line": 903,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "is_symlink",
+            "line": 909,
+            "lines": 14,
+            "complexity": 4
+          },
+          {
+            "name": "is_junction",
+            "line": 924,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "is_block_device",
+            "line": 930,
+            "lines": 15,
+            "complexity": 4
+          },
+          {
+            "name": "is_char_device",
+            "line": 946,
+            "lines": 15,
+            "complexity": 4
+          },
+          {
+            "name": "is_fifo",
+            "line": 962,
+            "lines": 15,
+            "complexity": 4
+          },
+          {
+            "name": "is_socket",
+            "line": 978,
+            "lines": 15,
+            "complexity": 4
+          },
+          {
+            "name": "samefile",
+            "line": 994,
+            "lines": 10,
+            "complexity": 2
+          },
+          {
+            "name": "open",
+            "line": 1005,
+            "lines": 9,
+            "complexity": 2
+          },
+          {
+            "name": "read_bytes",
+            "line": 1015,
+            "lines": 6,
+            "complexity": 1
+          },
+          {
+            "name": "read_text",
+            "line": 1022,
+            "lines": 7,
+            "complexity": 1
+          },
+          {
+            "name": "write_bytes",
+            "line": 1030,
+            "lines": 8,
+            "complexity": 1
+          },
+          {
+            "name": "write_text",
+            "line": 1039,
+            "lines": 10,
+            "complexity": 2
+          },
+          {
+            "name": "iterdir",
+            "line": 1050,
+            "lines": 8,
+            "complexity": 2
+          },
+          {
+            "name": "_scandir",
+            "line": 1059,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "_make_child_relpath",
+            "line": 1065,
+            "lines": 15,
+            "complexity": 3
+          },
+          {
+            "name": "glob",
+            "line": 1081,
+            "lines": 15,
+            "complexity": 6
+          },
+          {
+            "name": "rglob",
+            "line": 1097,
+            "lines": 14,
+            "complexity": 6
+          },
+          {
+            "name": "walk",
+            "line": 1112,
+            "lines": 44,
+            "complexity": 10
+          },
+          {
+            "name": "__init__",
+            "line": 1157,
+            "lines": 6,
+            "complexity": 2
+          },
+          {
+            "name": "__new__",
+            "line": 1164,
+            "lines": 4,
+            "complexity": 3
+          },
+          {
+            "name": "__enter__",
+            "line": 1169,
+            "lines": 13,
+            "complexity": 1
+          },
+          {
+            "name": "__exit__",
+            "line": 1183,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "cwd",
+            "line": 1189,
+            "lines": 7,
+            "complexity": 1
+          },
+          {
+            "name": "home",
+            "line": 1198,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "absolute",
+            "line": 1204,
+            "lines": 23,
+            "complexity": 5
+          },
+          {
+            "name": "resolve",
+            "line": 1228,
+            "lines": 26,
+            "complexity": 4
+          },
+          {
+            "name": "check_eloop",
+            "line": 1234,
+            "lines": 4,
+            "complexity": 3
+          },
+          {
+            "name": "owner",
+            "line": 1255,
+            "lines": 9,
+            "complexity": 2
+          },
+          {
+            "name": "group",
+            "line": 1265,
+            "lines": 10,
+            "complexity": 2
+          },
+          {
+            "name": "readlink",
+            "line": 1276,
+            "lines": 7,
+            "complexity": 2
+          },
+          {
+            "name": "touch",
+            "line": 1284,
+            "lines": 21,
+            "complexity": 4
+          },
+          {
+            "name": "mkdir",
+            "line": 1306,
+            "lines": 16,
+            "complexity": 7
+          },
+          {
+            "name": "chmod",
+            "line": 1323,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "lchmod",
+            "line": 1329,
+            "lines": 6,
+            "complexity": 1
+          },
+          {
+            "name": "unlink",
+            "line": 1336,
+            "lines": 10,
+            "complexity": 3
+          },
+          {
+            "name": "rmdir",
+            "line": 1347,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "rename",
+            "line": 1353,
+            "lines": 12,
+            "complexity": 1
+          },
+          {
+            "name": "replace",
+            "line": 1366,
+            "lines": 12,
+            "complexity": 1
+          },
+          {
+            "name": "symlink_to",
+            "line": 1379,
+            "lines": 8,
+            "complexity": 2
+          },
+          {
+            "name": "hardlink_to",
+            "line": 1388,
+            "lines": 9,
+            "complexity": 2
+          },
+          {
+            "name": "expanduser",
+            "line": 1398,
+            "lines": 13,
+            "complexity": 6
+          },
+          {
+            "name": "__new__",
+            "line": 1421,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "__new__",
+            "line": 1433,
+            "lines": 3,
+            "complexity": 1
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "path": "pathlib.py",
+        "line": 388,
+        "rule": "Q004",
+        "message": "structural complexity 12; limit 10"
+      }
+    ],
+    "errors": [],
+    "summary": {
+      "files": 1,
+      "functions": 114,
+      "findings": 1,
+      "errors": 0
+    }
+  },
+  "argparse": {
+    "files": [
+      {
+        "path": "argparse.py",
+        "lines": 2650,
+        "functions": [
+          {
+            "name": "__repr__",
+            "line": 118,
+            "lines": 14,
+            "complexity": 5
+          },
+          {
+            "name": "_get_kwargs",
+            "line": 133,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "_get_args",
+            "line": 136,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "_copy_items",
+            "line": 140,
+            "lines": 10,
+            "complexity": 3
+          },
+          {
+            "name": "__init__",
+            "line": 164,
+            "lines": 27,
+            "complexity": 2
+          },
+          {
+            "name": "_indent",
+            "line": 195,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "_dedent",
+            "line": 199,
+            "lines": 4,
+            "complexity": 1
+          },
+          {
+            "name": "__init__",
+            "line": 206,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "format_help",
+            "line": 212,
+            "lines": 23,
+            "complexity": 7
+          },
+          {
+            "name": "_add_item",
+            "line": 236,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "start_section",
+            "line": 242,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "end_section",
+            "line": 248,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "add_text",
+            "line": 252,
+            "lines": 3,
+            "complexity": 3
+          },
+          {
+            "name": "add_usage",
+            "line": 256,
+            "lines": 4,
+            "complexity": 2
+          },
+          {
+            "name": "add_argument",
+            "line": 261,
+            "lines": 16,
+            "complexity": 3
+          },
+          {
+            "name": "add_arguments",
+            "line": 278,
+            "lines": 3,
+            "complexity": 2
+          },
+          {
+            "name": "format_help",
+            "line": 285,
+            "lines": 6,
+            "complexity": 2
+          },
+          {
+            "name": "_join_parts",
+            "line": 292,
+            "lines": 4,
+            "complexity": 4
+          },
+          {
+            "name": "_format_usage",
+            "line": 297,
+            "lines": 96,
+            "complexity": 15
+          },
+          {
+            "name": "get_lines",
+            "line": 345,
+            "lines": 20,
+            "complexity": 7
+          },
+          {
+            "name": "_format_actions_usage",
+            "line": 394,
+            "lines": 114,
+            "complexity": 29
+          },
+          {
+            "name": "_format_text",
+            "line": 509,
+            "lines": 6,
+            "complexity": 2
+          },
+          {
+            "name": "_format_action",
+            "line": 516,
+            "lines": 47,
+            "complexity": 9
+          },
+          {
+            "name": "_format_action_invocation",
+            "line": 564,
+            "lines": 22,
+            "complexity": 4
+          },
+          {
+            "name": "_metavar_formatter",
+            "line": 587,
+            "lines": 14,
+            "complexity": 3
+          },
+          {
+            "name": "format",
+            "line": 595,
+            "lines": 5,
+            "complexity": 2
+          },
+          {
+            "name": "_format_args",
+            "line": 602,
+            "lines": 27,
+            "complexity": 11
+          },
+          {
+            "name": "_expand_help",
+            "line": 630,
+            "lines": 11,
+            "complexity": 6
+          },
+          {
+            "name": "_iter_indented_subactions",
+            "line": 642,
+            "lines": 9,
+            "complexity": 2
+          },
+          {
+            "name": "_split_lines",
+            "line": 652,
+            "lines": 6,
+            "complexity": 1
+          },
+          {
+            "name": "_fill_text",
+            "line": 659,
+            "lines": 6,
+            "complexity": 1
+          },
+          {
+            "name": "_get_help_string",
+            "line": 666,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "_get_default_metavar_for_optional",
+            "line": 669,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "_get_default_metavar_for_positional",
+            "line": 672,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "_fill_text",
+            "line": 683,
+            "lines": 2,
+            "complexity": 2
+          },
+          {
+            "name": "_split_lines",
+            "line": 694,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "_get_help_string",
+            "line": 705,
+            "lines": 19,
+            "complexity": 6
+          },
+          {
+            "name": "_get_default_metavar_for_optional",
+            "line": 735,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "_get_default_metavar_for_positional",
+            "line": 738,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "_get_action_name",
+            "line": 746,
+            "lines": 21,
+            "complexity": 10
+          },
+          {
+            "name": "__init__",
+            "line": 776,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "__str__",
+            "line": 780,
+            "lines": 7,
+            "complexity": 2
+          },
+          {
+            "name": "__init__",
+            "line": 849,
+            "lines": 21,
+            "complexity": 1
+          },
+          {
+            "name": "_get_kwargs",
+            "line": 871,
+            "lines": 14,
+            "complexity": 2
+          },
+          {
+            "name": "format_usage",
+            "line": 886,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "__call__",
+            "line": 889,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "__init__",
+            "line": 897,
+            "lines": 46,
+            "complexity": 8
+          },
+          {
+            "name": "__call__",
+            "line": 945,
+            "lines": 3,
+            "complexity": 2
+          },
+          {
+            "name": "format_usage",
+            "line": 949,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "__init__",
+            "line": 955,
+            "lines": 28,
+            "complexity": 4
+          },
+          {
+            "name": "__call__",
+            "line": 984,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "__init__",
+            "line": 990,
+            "lines": 16,
+            "complexity": 1
+          },
+          {
+            "name": "__call__",
+            "line": 1007,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "__init__",
+            "line": 1013,
+            "lines": 13,
+            "complexity": 1
+          },
+          {
+            "name": "__init__",
+            "line": 1030,
+            "lines": 13,
+            "complexity": 1
+          },
+          {
+            "name": "__init__",
+            "line": 1047,
+            "lines": 28,
+            "complexity": 4
+          },
+          {
+            "name": "__call__",
+            "line": 1076,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "__init__",
+            "line": 1085,
+            "lines": 17,
+            "complexity": 1
+          },
+          {
+            "name": "__call__",
+            "line": 1103,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "__init__",
+            "line": 1112,
+            "lines": 13,
+            "complexity": 1
+          },
+          {
+            "name": "__call__",
+            "line": 1126,
+            "lines": 5,
+            "complexity": 2
+          },
+          {
+            "name": "__init__",
+            "line": 1135,
+            "lines": 11,
+            "complexity": 1
+          },
+          {
+            "name": "__call__",
+            "line": 1147,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "__init__",
+            "line": 1154,
+            "lines": 15,
+            "complexity": 2
+          },
+          {
+            "name": "__call__",
+            "line": 1170,
+            "lines": 8,
+            "complexity": 2
+          },
+          {
+            "name": "__init__",
+            "line": 1184,
+            "lines": 7,
+            "complexity": 2
+          },
+          {
+            "name": "__init__",
+            "line": 1192,
+            "lines": 22,
+            "complexity": 1
+          },
+          {
+            "name": "add_parser",
+            "line": 1215,
+            "lines": 29,
+            "complexity": 7
+          },
+          {
+            "name": "_get_subactions",
+            "line": 1245,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "__call__",
+            "line": 1248,
+            "lines": 32,
+            "complexity": 6
+          },
+          {
+            "name": "__call__",
+            "line": 1282,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "__init__",
+            "line": 1309,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "__call__",
+            "line": 1315,
+            "lines": 19,
+            "complexity": 8
+          },
+          {
+            "name": "__repr__",
+            "line": 1335,
+            "lines": 7,
+            "complexity": 5
+          },
+          {
+            "name": "__init__",
+            "line": 1354,
+            "lines": 3,
+            "complexity": 2
+          },
+          {
+            "name": "__eq__",
+            "line": 1358,
+            "lines": 4,
+            "complexity": 2
+          },
+          {
+            "name": "__contains__",
+            "line": 1363,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "__init__",
+            "line": 1369,
+            "lines": 49,
+            "complexity": 1
+          },
+          {
+            "name": "register",
+            "line": 1422,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "_registry_get",
+            "line": 1426,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "set_defaults",
+            "line": 1432,
+            "lines": 8,
+            "complexity": 3
+          },
+          {
+            "name": "get_default",
+            "line": 1441,
+            "lines": 5,
+            "complexity": 4
+          },
+          {
+            "name": "add_argument",
+            "line": 1451,
+            "lines": 50,
+            "complexity": 14
+          },
+          {
+            "name": "add_argument_group",
+            "line": 1502,
+            "lines": 4,
+            "complexity": 1
+          },
+          {
+            "name": "add_mutually_exclusive_group",
+            "line": 1507,
+            "lines": 4,
+            "complexity": 1
+          },
+          {
+            "name": "_add_action",
+            "line": 1512,
+            "lines": 20,
+            "complexity": 5
+          },
+          {
+            "name": "_remove_action",
+            "line": 1533,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "_add_container_actions",
+            "line": 1536,
+            "lines": 43,
+            "complexity": 10
+          },
+          {
+            "name": "_get_positional_kwargs",
+            "line": 1580,
+            "lines": 14,
+            "complexity": 3
+          },
+          {
+            "name": "_get_optional_kwargs",
+            "line": 1595,
+            "lines": 33,
+            "complexity": 8
+          },
+          {
+            "name": "_pop_action_class",
+            "line": 1629,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "_get_handler",
+            "line": 1633,
+            "lines": 8,
+            "complexity": 2
+          },
+          {
+            "name": "_check_conflict",
+            "line": 1642,
+            "lines": 13,
+            "complexity": 4
+          },
+          {
+            "name": "_handle_conflict_error",
+            "line": 1656,
+            "lines": 8,
+            "complexity": 2
+          },
+          {
+            "name": "_handle_conflict_resolve",
+            "line": 1665,
+            "lines": 13,
+            "complexity": 3
+          },
+          {
+            "name": "__init__",
+            "line": 1682,
+            "lines": 21,
+            "complexity": 1
+          },
+          {
+            "name": "_add_action",
+            "line": 1704,
+            "lines": 4,
+            "complexity": 1
+          },
+          {
+            "name": "_remove_action",
+            "line": 1709,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "add_argument_group",
+            "line": 1713,
+            "lines": 7,
+            "complexity": 1
+          },
+          {
+            "name": "__init__",
+            "line": 1724,
+            "lines": 4,
+            "complexity": 1
+          },
+          {
+            "name": "_add_action",
+            "line": 1729,
+            "lines": 7,
+            "complexity": 2
+          },
+          {
+            "name": "_remove_action",
+            "line": 1737,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "add_mutually_exclusive_group",
+            "line": 1741,
+            "lines": 7,
+            "complexity": 1
+          },
+          {
+            "name": "__init__",
+            "line": 1772,
+            "lines": 62,
+            "complexity": 6
+          },
+          {
+            "name": "identity",
+            "line": 1812,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "_get_kwargs",
+            "line": 1838,
+            "lines": 10,
+            "complexity": 2
+          },
+          {
+            "name": "add_subparsers",
+            "line": 1852,
+            "lines": 30,
+            "complexity": 5
+          },
+          {
+            "name": "_add_action",
+            "line": 1883,
+            "lines": 6,
+            "complexity": 2
+          },
+          {
+            "name": "_get_optional_actions",
+            "line": 1890,
+            "lines": 4,
+            "complexity": 3
+          },
+          {
+            "name": "_get_positional_actions",
+            "line": 1895,
+            "lines": 4,
+            "complexity": 3
+          },
+          {
+            "name": "parse_args",
+            "line": 1903,
+            "lines": 9,
+            "complexity": 3
+          },
+          {
+            "name": "parse_known_args",
+            "line": 1913,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "_parse_known_args2",
+            "line": 1916,
+            "lines": 37,
+            "complexity": 12
+          },
+          {
+            "name": "_parse_known_args",
+            "line": 1954,
+            "lines": 296,
+            "complexity": 38
+          },
+          {
+            "name": "take_action",
+            "line": 2001,
+            "lines": 18,
+            "complexity": 6
+          },
+          {
+            "name": "consume_optional",
+            "line": 2021,
+            "lines": 94,
+            "complexity": 16
+          },
+          {
+            "name": "consume_positionals",
+            "line": 2121,
+            "lines": 26,
+            "complexity": 6
+          },
+          {
+            "name": "_read_args_from_files",
+            "line": 2251,
+            "lines": 26,
+            "complexity": 7
+          },
+          {
+            "name": "convert_arg_line_to_args",
+            "line": 2278,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "_match_argument",
+            "line": 2281,
+            "lines": 21,
+            "complexity": 3
+          },
+          {
+            "name": "_match_arguments_partial",
+            "line": 2303,
+            "lines": 16,
+            "complexity": 9
+          },
+          {
+            "name": "_parse_optional",
+            "line": 2320,
+            "lines": 45,
+            "complexity": 11
+          },
+          {
+            "name": "_get_option_tuples",
+            "line": 2366,
+            "lines": 43,
+            "complexity": 14
+          },
+          {
+            "name": "_get_nargs_pattern",
+            "line": 2410,
+            "lines": 41,
+            "complexity": 16
+          },
+          {
+            "name": "parse_intermixed_args",
+            "line": 2456,
+            "lines": 9,
+            "complexity": 3
+          },
+          {
+            "name": "parse_known_intermixed_args",
+            "line": 2466,
+            "lines": 17,
+            "complexity": 4
+          },
+          {
+            "name": "_get_values",
+            "line": 2487,
+            "lines": 50,
+            "complexity": 19
+          },
+          {
+            "name": "_get_value",
+            "line": 2538,
+            "lines": 24,
+            "complexity": 4
+          },
+          {
+            "name": "_check_value",
+            "line": 2563,
+            "lines": 11,
+            "complexity": 4
+          },
+          {
+            "name": "format_usage",
+            "line": 2578,
+            "lines": 5,
+            "complexity": 1
+          },
+          {
+            "name": "format_help",
+            "line": 2584,
+            "lines": 22,
+            "complexity": 2
+          },
+          {
+            "name": "_get_formatter",
+            "line": 2607,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "print_usage",
+            "line": 2613,
+            "lines": 4,
+            "complexity": 2
+          },
+          {
+            "name": "print_help",
+            "line": 2618,
+            "lines": 4,
+            "complexity": 2
+          },
+          {
+            "name": "_print_message",
+            "line": 2623,
+            "lines": 7,
+            "complexity": 4
+          },
+          {
+            "name": "exit",
+            "line": 2634,
+            "lines": 4,
+            "complexity": 2
+          },
+          {
+            "name": "error",
+            "line": 2639,
+            "lines": 12,
+            "complexity": 1
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "path": "argparse.py",
+        "line": 297,
+        "rule": "Q003",
+        "message": "function spans 96 lines; limit 50"
+      },
+      {
+        "path": "argparse.py",
+        "line": 297,
+        "rule": "Q004",
+        "message": "structural complexity 15; limit 10"
+      },
+      {
+        "path": "argparse.py",
+        "line": 394,
+        "rule": "Q003",
+        "message": "function spans 114 lines; limit 50"
+      },
+      {
+        "path": "argparse.py",
+        "line": 394,
+        "rule": "Q004",
+        "message": "structural complexity 29; limit 10"
+      },
+      {
+        "path": "argparse.py",
+        "line": 602,
+        "rule": "Q004",
+        "message": "structural complexity 11; limit 10"
+      },
+      {
+        "path": "argparse.py",
+        "line": 1451,
+        "rule": "Q004",
+        "message": "structural complexity 14; limit 10"
+      },
+      {
+        "path": "argparse.py",
+        "line": 1777,
+        "rule": "Q002",
+        "message": "mutable default may share state between calls"
+      },
+      {
+        "path": "argparse.py",
+        "line": 1772,
+        "rule": "Q003",
+        "message": "function spans 62 lines; limit 50"
+      },
+      {
+        "path": "argparse.py",
+        "line": 1916,
+        "rule": "Q004",
+        "message": "structural complexity 12; limit 10"
+      },
+      {
+        "path": "argparse.py",
+        "line": 1954,
+        "rule": "Q003",
+        "message": "function spans 296 lines; limit 50"
+      },
+      {
+        "path": "argparse.py",
+        "line": 1954,
+        "rule": "Q004",
+        "message": "structural complexity 38; limit 10"
+      },
+      {
+        "path": "argparse.py",
+        "line": 2021,
+        "rule": "Q003",
+        "message": "function spans 94 lines; limit 50"
+      },
+      {
+        "path": "argparse.py",
+        "line": 2021,
+        "rule": "Q004",
+        "message": "structural complexity 16; limit 10"
+      },
+      {
+        "path": "argparse.py",
+        "line": 2320,
+        "rule": "Q004",
+        "message": "structural complexity 11; limit 10"
+      },
+      {
+        "path": "argparse.py",
+        "line": 2366,
+        "rule": "Q004",
+        "message": "structural complexity 14; limit 10"
+      },
+      {
+        "path": "argparse.py",
+        "line": 2410,
+        "rule": "Q004",
+        "message": "structural complexity 16; limit 10"
+      },
+      {
+        "path": "argparse.py",
+        "line": 2487,
+        "rule": "Q004",
+        "message": "structural complexity 19; limit 10"
+      }
+    ],
+    "errors": [],
+    "summary": {
+      "files": 1,
+      "functions": 137,
+      "findings": 17,
+      "errors": 0
+    }
+  },
+  "textwrap": {
+    "files": [
+      {
+        "path": "textwrap.py",
+        "lines": 491,
+        "functions": [
+          {
+            "name": "__init__",
+            "line": 112,
+            "lines": 26,
+            "complexity": 1
+          },
+          {
+            "name": "_munge_whitespace",
+            "line": 143,
+            "lines": 12,
+            "complexity": 3
+          },
+          {
+            "name": "_split",
+            "line": 157,
+            "lines": 21,
+            "complexity": 4
+          },
+          {
+            "name": "_fix_sentence_endings",
+            "line": 179,
+            "lines": 17,
+            "complexity": 4
+          },
+          {
+            "name": "_handle_long_word",
+            "line": 197,
+            "lines": 34,
+            "complexity": 9
+          },
+          {
+            "name": "_wrap_chunks",
+            "line": 238,
+            "lines": 102,
+            "complexity": 30
+          },
+          {
+            "name": "_split_chunks",
+            "line": 341,
+            "lines": 3,
+            "complexity": 1
+          },
+          {
+            "name": "wrap",
+            "line": 347,
+            "lines": 13,
+            "complexity": 2
+          },
+          {
+            "name": "fill",
+            "line": 361,
+            "lines": 8,
+            "complexity": 1
+          },
+          {
+            "name": "wrap",
+            "line": 373,
+            "lines": 12,
+            "complexity": 1
+          },
+          {
+            "name": "fill",
+            "line": 386,
+            "lines": 11,
+            "complexity": 1
+          },
+          {
+            "name": "shorten",
+            "line": 398,
+            "lines": 14,
+            "complexity": 1
+          },
+          {
+            "name": "dedent",
+            "line": 419,
+            "lines": 49,
+            "complexity": 12
+          },
+          {
+            "name": "indent",
+            "line": 470,
+            "lines": 16,
+            "complexity": 2
+          },
+          {
+            "name": "predicate",
+            "line": 479,
+            "lines": 2,
+            "complexity": 1
+          },
+          {
+            "name": "prefixed_lines",
+            "line": 482,
+            "lines": 3,
+            "complexity": 3
+          }
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "path": "textwrap.py",
+        "line": 238,
+        "rule": "Q003",
+        "message": "function spans 102 lines; limit 50"
+      },
+      {
+        "path": "textwrap.py",
+        "line": 238,
+        "rule": "Q004",
+        "message": "structural complexity 30; limit 10"
+      },
+      {
+        "path": "textwrap.py",
+        "line": 419,
+        "rule": "Q004",
+        "message": "structural complexity 12; limit 10"
+      }
+    ],
+    "errors": [],
+    "summary": {
+      "files": 1,
+      "functions": 16,
+      "findings": 3,
+      "errors": 0
+    }
+  }
+}
