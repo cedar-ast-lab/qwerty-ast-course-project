@@ -38,6 +38,8 @@ results/manifest.json 记录当前 Python 版本及五个 CPython 标准库模�
 
 ## 项目使用
 
+项目地址：https://github.com/cedar-ast-lab/qwerty-ast-course-project
+
 源码、测试、实验记录和技术报告在本仓库提供。请参见上述命令运行分析器和测试。
 
 ## 开源许可
@@ -47,5 +49,6 @@ results/manifest.json 记录当前 Python 版本及五个 CPython 标准库模�
 ## 报告排版复现
 
 报告采用 Nature 风格双栏排版。可选构建脚本 build_pdf_nature.py 需要 reportlab 与 pypdfium2，并使用 Windows 宋体和黑体字体；这些仅用于生成报告，不是分析器运行依赖。
+
 
 
